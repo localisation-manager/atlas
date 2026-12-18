@@ -23,6 +23,84 @@
             }
           ],
           "blocker": ""
+        },
+        {
+          "id": "wave-2027-1",
+          "name": "Maltese, Filipino",
+          "note": "2027 launch via Atlas. Q1 wave.",
+          "segments": [
+            {
+              "eta": "2027-01-15",
+              "status": "tentative",
+              "label": "Jan"
+            }
+          ],
+          "blocker": ""
+        },
+        {
+          "id": "wave-2027-2",
+          "name": "Latvian, Estonian",
+          "note": "2027 launch via Atlas. Q1 wave.",
+          "segments": [
+            {
+              "eta": "2027-02-15",
+              "status": "tentative",
+              "label": "Feb"
+            }
+          ],
+          "blocker": ""
+        },
+        {
+          "id": "wave-2027-3",
+          "name": "Slovenian, Lithuanian",
+          "note": "2027 launch via Atlas. Q1 wave.",
+          "segments": [
+            {
+              "eta": "2027-03-15",
+              "status": "tentative",
+              "label": "Mar"
+            }
+          ],
+          "blocker": ""
+        },
+        {
+          "id": "wave-2027-4",
+          "name": "Sinhala, Slovak",
+          "note": "2027 launch via Atlas. Q2 wave.",
+          "segments": [
+            {
+              "eta": "2027-04-15",
+              "status": "tentative",
+              "label": "Apr"
+            }
+          ],
+          "blocker": ""
+        },
+        {
+          "id": "wave-2027-5",
+          "name": "Papiamento, Hindi",
+          "note": "2027 launch via Atlas. Q2 wave.",
+          "segments": [
+            {
+              "eta": "2027-05-15",
+              "status": "tentative",
+              "label": "May"
+            }
+          ],
+          "blocker": ""
+        },
+        {
+          "id": "wave-2027-6",
+          "name": "Catalan, Basque, Georgian",
+          "note": "2027 launch via Atlas. Q2 wave.",
+          "segments": [
+            {
+              "eta": "2027-06-15",
+              "status": "tentative",
+              "label": "Jun"
+            }
+          ],
+          "blocker": ""
         }
       ]
     },
@@ -48,7 +126,7 @@
               "label": "Tier 1"
             },
             {
-              "eta": "2027-01-25",
+              "eta": "2027-02-01",
               "status": "tentative",
               "label": "Academy"
             },
@@ -89,15 +167,15 @@
         {
           "id": "hubspot-emails",
           "name": "4 · HubSpot emails",
-          "note": "HubSpot marketing email content only.",
+          "note": "HubSpot marketing email content",
           "segments": [
             {
-              "eta": "2027-02-15",
-              "status": "tentative",
+              "eta": "2027-02-01",
+              "status": "blocked",
               "label": "Q1"
             }
           ],
-          "blocker": ""
+          "blocker": "Team Blaze migration HubSpot emails to Fresha Comms"
         }
       ]
     },
