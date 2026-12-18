@@ -9,12 +9,17 @@
         {
           "id": "hi-he",
           "name": "Hebrew",
-          "note": "First locale launched via Atlas",
+          "note": "First locale launched via Atlas.\nV1 (Dec): AI-only version, to test the baseline.\nV2 (Jan): after the project restructure, AI translation improved with content-specific guidelines.",
           "segments": [
             {
-              "eta": "2026-12-28",
+              "eta": "2026-12-21",
+              "status": "dated",
+              "label": "V1"
+            },
+            {
+              "eta": "2027-01-15",
               "status": "tentative",
-              "label": "Q4"
+              "label": "V2"
             }
           ],
           "blocker": ""
@@ -74,12 +79,12 @@
           "note": "",
           "segments": [
             {
-              "eta": "2026-12-28",
-              "status": "blocked",
+              "eta": "2026-11-26",
+              "status": "shipped",
               "label": "Q4"
             }
           ],
-          "blocker": "Blocked by Dealers migrating their Twilio integration to github"
+          "blocker": ""
         },
         {
           "id": "hubspot-emails",
@@ -89,20 +94,7 @@
             {
               "eta": "2027-02-15",
               "status": "tentative",
-              "label": "Q1 2027"
-            }
-          ],
-          "blocker": ""
-        },
-        {
-          "id": "legal",
-          "name": "5 · Legal content",
-          "note": "",
-          "segments": [
-            {
-              "eta": "2027-01-16",
-              "status": "tentative",
-              "label": "Q1 2027"
+              "label": "Q1"
             }
           ],
           "blocker": ""
