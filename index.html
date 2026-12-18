@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Atlas Roadmap Timeline — H2 2026</title>
+<title>Atlas Roadmap Timeline — Jul 2026 to Mar 2027</title>
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -249,7 +249,7 @@
 
   .months-row {
     display: grid;
-    grid-template-columns: repeat(6, 1fr);
+    grid-template-columns: repeat(9, 1fr);
     position: relative;
   }
 
@@ -417,7 +417,7 @@
     position: absolute;
     inset: 0;
     display: grid;
-    grid-template-columns: repeat(6, 1fr);
+    grid-template-columns: repeat(9, 1fr);
     pointer-events: none;
   }
 
@@ -712,7 +712,7 @@
   <div class="top-bar-inner">
     <div class="logo-mark">A</div>
     <h1>Atlas &mdash; Rollout &amp; Migration Roadmap</h1>
-    <span class="subtitle">H2 2026</span>
+    <span class="subtitle">H2 2026 &ndash; Q1 2027</span>
     <span class="data-actions">
       <button class="data-btn" id="export-btn" title="Download data as JSON">Export</button>
       <button class="data-btn" id="reset-btn" title="Clear local edits and reload published data">Reset</button>
@@ -733,7 +733,7 @@
 
   <div class="timeline-card">
     <div class="month-header">
-      <div class="label-cell">H2 2026</div>
+      <div class="label-cell">2026 &rarr; Q1 2027</div>
       <div class="months-row" id="months-row">
         <div class="month-cell">Jul</div>
         <div class="month-cell">Aug</div>
@@ -741,6 +741,9 @@
         <div class="month-cell">Oct</div>
         <div class="month-cell">Nov</div>
         <div class="month-cell">Dec</div>
+        <div class="month-cell">Jan</div>
+        <div class="month-cell">Feb</div>
+        <div class="month-cell">Mar</div>
       </div>
     </div>
     <div id="tracks-container"></div>
@@ -915,25 +918,20 @@ function undo() {
    TIMELINE HELPERS
    ================================================================ */
 // Use equal-width months so bars align perfectly with the grid lines.
-// Each month occupies exactly 1/6 of the timeline width.
+// The timeline runs from Jul 2026 to Mar 2027 (9 equal-width months).
 // Within a month, days are positioned proportionally.
+const TIMELINE_START_YEAR = 2026, TIMELINE_START_MONTH = 6; // Jul 2026
+const TIMELINE_MONTHS = 9;
 function dateToPercent(dateStr) {
   const d = new Date(dateStr + 'T00:00:00');
-  const monthIndex = d.getMonth() - 6; // 0 = Jul … 5 = Dec
+  const monthIndex = (d.getFullYear() - TIMELINE_START_YEAR) * 12 + d.getMonth() - TIMELINE_START_MONTH;
   const day = d.getDate() - 1;
   const daysInMonth = new Date(d.getFullYear(), d.getMonth() + 1, 0).getDate();
-  return ((monthIndex + day / daysInMonth) / 6) * 100;
+  return ((monthIndex + day / daysInMonth) / TIMELINE_MONTHS) * 100;
 }
 
 function todayPercent() {
-  const now = new Date();
-  if (now.getFullYear() !== 2026) {
-    // If viewing outside H2 2026, pin to Jul 21 for demo purposes
-    return dateToPercent('2026-07-21');
-  }
-  const m = now.getMonth();
-  if (m < 6 || m > 11) return -1; // outside H2
-  return dateToPercent(now.toISOString().slice(0, 10));
+  return dateToPercent(new Date().toISOString().slice(0, 10)); // outside the window gives <0 or >100 and is hidden
 }
 
 function formatDate(dateStr) {
@@ -1063,7 +1061,7 @@ function renderTracks() {
       // Grid lines
       const gridLines = document.createElement('div');
       gridLines.className = 'grid-lines';
-      for (let i = 0; i < 6; i++) gridLines.appendChild(document.createElement('div'));
+      for (let i = 0; i < TIMELINE_MONTHS; i++) gridLines.appendChild(document.createElement('div'));
       timelineEl.appendChild(gridLines);
 
       // Today marker

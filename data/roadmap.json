@@ -87,12 +87,12 @@
           "note": "HubSpot marketing email content only.",
           "segments": [
             {
-              "eta": "2026-12-28",
-              "status": "blocked",
-              "label": "Q4"
+              "eta": "2027-02-15",
+              "status": "tentative",
+              "label": "Q1 2027"
             }
           ],
-          "blocker": "Blocked until HubSpot's audience-variants beta is out. Raised by Dylan, no public API docs yet."
+          "blocker": ""
         },
         {
           "id": "legal",
