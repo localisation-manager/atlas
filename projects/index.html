@@ -723,18 +723,11 @@ var LOOKUP = [
     tags: ['training', 'one-pager', 'internal', 'sales material', 'onboarding'],
   },
   {
-    content: 'Push notification to customers',
-    alts: ['Mobile push notification', 'In-app notification', 'Customer push alert'],
-    project: 'Marketplace',
-    audience: 'b2c',
-    tags: ['push notification', 'mobile notification', 'in-app notification', 'customer alert'],
-  },
-  {
-    content: 'Push notification to partners',
-    alts: ['Partner push notification', 'Partner mobile alert'],
-    project: 'Fresha Partner',
+    content: 'A push notification, in-app message or modal (Comms)',
+    alts: ['Push notification', 'Mobile push notification', 'In-app message', 'In-app notification', 'Modal', 'Pop-up', 'Product announcement', 'Feature launch campaign', 'Comms campaign'],
+    project: 'Comms',
     audience: 'b2b',
-    tags: ['push notification', 'mobile notification', 'partner alert'],
+    tags: ['comms', 'push notification', 'mobile notification', 'in-app', 'in-app notification', 'modal', 'pop-up', 'announcement', 'feature launch', 'campaign'],
   },
   {
     content: 'A new repo that needs localisation',
@@ -869,6 +862,7 @@ var FLOW = {
       { label: 'Help / Knowledge', desc: 'Help center article or video subtitle', result: 'Help Center', note: 'Strapi articles + Mux SRT subtitles.' },
       { label: 'Landing page', desc: 'B2B sell / product page', result: 'Business Landing Pages' },
       { label: 'CRM / HubSpot', desc: 'Marketing email or CRM content', result: 'HubSpot Partner CRM' },
+      { label: 'Push, in-app or modal', desc: 'Product announcements and feature launches sent through Comms', result: 'Comms', note: 'Push notifications, in-app messages and modals all live in the Comms project.' },
     ]
   },
   b2b_ui: {
@@ -885,7 +879,7 @@ var FLOW = {
       { label: 'Email', desc: 'SendGrid email to customers', result: 'Customer Emails' },
       { label: 'SMS', desc: 'Text message to customers', result: 'Customer SMS' },
       { label: 'WhatsApp', desc: 'WhatsApp message via Twilio', result: 'WhatsApp Customer Notifications', note: 'Must follow Meta template rules.' },
-      { label: 'Push notification', desc: 'Mobile push to customers', result: 'Marketplace', note: 'Push notifications live in the Marketplace project.' },
+      { label: 'Push notification', desc: 'Mobile push to customers', result: 'Comms', note: 'Push notifications, in-app messages and modals live in the Comms project.' },
       { label: 'Landing page (SEO)', desc: 'City/category pages from Landing Pages Manager', result: 'SEO Landing Pages' },
       { label: 'Blog', desc: 'Strapi blog post', result: 'Blog' },
       { label: 'Ads / Keywords', desc: 'Google Ads, social ads, PPC', result: 'Performance Marketing' },
